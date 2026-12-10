@@ -109,7 +109,8 @@ body {
 }
 
 .avatar-wrap:hover .contact-popover,
-.avatar-wrap:focus-within .contact-popover {
+.avatar-wrap:focus-within .contact-popover,
+.avatar-wrap.is-intro .contact-popover {
     opacity: 1;
     transform: translateX(0);
     pointer-events: auto;
