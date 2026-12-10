@@ -4,8 +4,8 @@
  *    after the page loads, then hides. Hover / keyboard focus still
  *    opens it afterwards (handled in CSS).
  * 2. Download PDF: triggers the browser's print dialog with a custom
- *    file name suggested in the "Save as PDF" output. Bound to the
- *    "Download PDF" button in index.html.
+ *    file name suggested in the "Save as PDF" output (taken from
+ *    <html data-pdf-name>, if set). Bound to the "Download PDF" button.
  */
 (function () {
     const INTRO_DURATION_MS = 3000;
@@ -28,7 +28,8 @@
 
 function downloadPDF() {
     const originalTitle = document.title;
-    document.title = 'CV-LyDucHuy-DevOpsEngineer';
+    // Each CV variant can set its own file name via <html data-pdf-name="...">.
+    document.title = document.documentElement.getAttribute('data-pdf-name') || 'CV-LyDucHuy-DevOpsEngineer';
     window.print();
     document.title = originalTitle;
 }

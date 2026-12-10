@@ -4,6 +4,8 @@
 
 🌐 **Live site:** [lyduchuy1204.github.io/cv](https://lyduchuy1204.github.io/cv/)
 
+☸️ **Kubernetes-focused variant:** [lyduchuy1204.github.io/cv/on-premise](https://lyduchuy1204.github.io/cv/on-premise/)
+
 [![Deploy CV to GitHub Pages](https://github.com/lyduchuy1204/cv/actions/workflows/deploy.yml/badge.svg)](https://github.com/lyduchuy1204/cv/actions/workflows/deploy.yml)
 
 This repository hosts my online CV, served as a static site through
@@ -44,6 +46,8 @@ about cloud and DevOps topics.
 ```
 cv/
 ├── index.html                 # CV entry point (HTML content)
+├── on-premise/
+│   └── index.html             # Kubernetes / platform-focused CV variant
 ├── README.md                  # This file
 ├── .gitignore                 # Ignored files
 ├── assets/
