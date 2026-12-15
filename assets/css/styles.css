@@ -34,6 +34,9 @@ body {
     color: var(--color-text);
     background-color: #f0f0f0;
     line-height: var(--line-height);
+    /* Stop mobile browsers from enlarging text, so the A4 layout stays exact */
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 /* Container */
@@ -330,48 +333,34 @@ ul li {
     }
 }
 
-/* Responsive */
-@media screen and (max-width: 768px) {
-    :root {
-        --margin-left: 10mm;
-        --margin-right: 10mm;
-    }
-
-    .cv-container {
-        margin: 10px;
-    }
-
-    .page {
-        min-height: auto;
-    }
-
-    .entry-header,
-    .entry-subheader {
-        flex-direction: column;
-    }
-
-    .entry-header .date,
-    .entry-subheader .location {
-        margin-top: 2px;
-    }
-
-    .download-btn {
-        position: static;
-        display: block;
-        width: 100%;
-        margin-bottom: 10px;
-    }
-
+/* Small screens (phones, tablets, narrow windows)
+ * Pages keep their A4 size. Each HTML file sets
+ * <meta name="viewport" content="width=834">, so phone browsers
+ * (Chrome, Safari, Samsung Internet...) render one A4 page width
+ * (210mm + 2 x 20px) and scale it to fit the screen, like a PDF.
+ * Only the floating avatar and button move above the CV here,
+ * because there is no free space beside the page. */
+@media screen and (max-width: 1100px) {
     .avatar-wrap {
         position: static;
-        flex-direction: column;
-        align-items: center;
-        margin: 10px 0;
+        justify-content: center;
+        margin: 10px auto 0;
+    }
+
+    .screen-avatar {
+        width: 80px;
+        height: 80px;
     }
 
     .contact-popover {
         opacity: 1;
         transform: none;
         pointer-events: auto;
+    }
+
+    .download-btn {
+        position: static;
+        display: block;
+        margin: 10px auto 0;
     }
 }
