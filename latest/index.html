@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" data-pdf-name="CV-LyDucHuy-DevOpsEngineer">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HuyLy - DevOps Engineer</title>
+    <meta name="description" content="Curriculum Vitae of Ly Duc Huy - DevOps / DevSecOps Engineer focused on AWS EKS, GitOps, cost optimization and cloud security">
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Avatar with hover contact panel (screen only, hidden in print) -->
+        <div class="avatar-wrap">
+            <img class="screen-avatar" src="../assets/img/avatar.jpg" alt="Ly Duc Huy">
+            <div class="contact-popover" role="menu" aria-label="Contact links">
+                <a href="https://zalo.me/0903882366" target="_blank" rel="noopener" title="Zalo: 0903 882 366" aria-label="Zalo">
+                    <i class="fa-solid fa-comment-dots"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/lyduchuy1204" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </a>
+                <a href="https://github.com/lyduchuy1204" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="mailto:lyduchuy1204@gmail.com" title="lyduchuy1204@gmail.com" aria-label="Email">
+                    <i class="fa-solid fa-envelope"></i>
+                </a>
+                <a href="https://skillsprofile.skillbuilder.aws/user/lyduchuy1204/" target="_blank" rel="noopener" title="AWS Skill Builder" aria-label="AWS Skill Builder">
+                    <i class="fa-brands fa-aws"></i>
+                </a>
+                <a href="https://credly.com/users/lyduchuy1204/" target="_blank" rel="noopener" title="Credly" aria-label="Credly">
+                    <i class="fa-solid fa-award"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Download Button -->
+        <button class="download-btn" onclick="downloadPDF()">Download PDF</button>
+
+        <!-- PAGE 1 -->
+        <div class="page" id="page1">
+            <!-- Header -->
+            <header class="cv-header">
+                <h1>LY DUC HUY</h1>
+                <p class="cv-title">DevOps / Cloud / Site Reliability Engineer</p>
+                <p class="contact-line">lyduchuy1204@gmail.com | +84 903 882 366 | Ho Chi Minh City | <a href="https://www.linkedin.com/in/lyduchuy1204" target="_blank" rel="noopener">linkedin.com/in/lyduchuy1204</a></p>
+            </header>
+
+            <!-- Summary -->
+            <section class="cv-section">
+                <h2>SUMMARY</h2>
+                <p class="summary-text">DevOps Engineer with over 5 years in software and infrastructure engineering, including nearly 5 years of hands-on experience running production workloads on AWS and Amazon EKS. Builds GitOps delivery with Helm and ArgoCD, protects public endpoints with Cloudflare, and cuts cloud spend through capacity baselines, Spot Instances and Savings Plans. Experienced in banking-grade compliance (PCI DSS 4.0) and in building AI agent Skills and Plugins that automate security and operations work.</p>
+            </section>
+
+            <!-- Skills -->
+            <section class="cv-section">
+                <h2>SKILLS</h2>
+                <div class="skills-grid">
+                    <div class="skill-row">
+                        <span class="skill-label">Cloud &amp; IaC:</span>
+                        <span class="skill-value">AWS (VPC, EKS, Lambda, API Gateway, CloudFront, Transit Gateway, Secrets Manager), Terraform</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Kubernetes &amp; GitOps:</span>
+                        <span class="skill-value">Amazon EKS, Helm, ArgoCD, HPA, AWS Load Balancer Controller, Docker</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">CI/CD:</span>
+                        <span class="skill-value">GitLab CI, Jenkins (Shared Libraries), AWS CodePipeline, AWS CodeBuild</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Edge &amp; Security:</span>
+                        <span class="skill-value">Cloudflare (WAF, DNS, proxy), Prisma Cloud, SAST, DAST, PCI DSS 4.0</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">Monitoring:</span>
+                        <span class="skill-value">Grafana, Prometheus, CloudWatch, OpenSearch/ELK</span>
+                    </div>
+                    <div class="skill-row">
+                        <span class="skill-label">AI &amp; Automation:</span>
+                        <span class="skill-value">AI agent Skills/Plugins, MCP servers, Python, Bash, Groovy</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experience -->
+            <section class="cv-section">
+                <h2>EXPERIENCE</h2>
+
+                <!-- YODY -->
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">YODY FASHION JOINT STOCK COMPANY</span>
+                        <span class="date">09/2026 &ndash; Present</span>
+                    </div>
+                    <div class="entry-subheader">
+                        <span class="title">DevSecOps Engineer</span>
+                        <span class="location">Ho Chi Minh City</span>
+                    </div>
+                    <p class="entry-description">Operate and secure the Amazon EKS platform for YODY's retail and e-commerce systems.</p>
+                    <ul>
+                        <li>Built an EKS capacity optimization process based on workload baselines, right-sizing pods and nodes.</li>
+                        <li>Reduced infrastructure costs by 50&ndash;70% by moving workloads to Spot Instances and adopting Savings Plans.</li>
+                        <li>Designed ALB ingress with the AWS Load Balancer Controller, separating public and internal traffic.</li>
+                        <li>Placed MCP and application servers behind Cloudflare, blocking attacks before they reach the origin.</li>
+                        <li>Restructured Kubernetes manifests into Helm charts on ArgoCD, integrated with AWS Secrets Manager.</li>
+                        <li>Built AI agent Skills, Plugins and a knowledge base for SecOps, cutting routine work time by 80%.</li>
+                    </ul>
+                </div>
+
+                <!-- VPBank -->
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">VPBANK SMBC FINANCE COMPANY LIMITED</span>
+                        <span class="date">11/2024 &ndash; 07/2026</span>
+                    </div>
+                    <div class="entry-subheader">
+                        <span class="title">DevOps Engineer</span>
+                        <span class="location">Ho Chi Minh City</span>
+                    </div>
+                    <p class="project-name">Project: FEOL 2.0 &ndash; FE Online 2.0 integrated with UBank by VPBank</p>
+                    <ul>
+                        <li>Kept CI/CD pipelines compliant with SDLC, DR, and security policies, supporting PCI DSS 4.0.</li>
+                        <li>Ran scalable AWS systems with zero-downtime transactions at peak, moving key parts to serverless.</li>
+                        <li>Operated EKS on Fargate for microservices with HPA and ALB ingress.</li>
+                        <li>Reduced monthly logging costs by 60% through centralized log processing with Kinesis Data Firehose and S3.</li>
+                        <li>Managed multiple AWS accounts with AWS Organizations; cut spend with Savings Plans.</li>
+                        <li>Built CI/CD for backend, serverless APIs, and mobile app with SAST, DAST, and Prisma Cloud.</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- PAGE 2 -->
+        <div class="page" id="page2">
+            <section class="cv-section">
+
+                <!-- Samsung -->
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">SAMSUNG ELECTRONICS HCMC CE COMPLEX</span>
+                        <span class="date">03/2024 &ndash; 10/2024</span>
+                    </div>
+                    <div class="entry-subheader">
+                        <span class="title">Integration Engineer</span>
+                        <span class="location">Ho Chi Minh City</span>
+                    </div>
+                    <p class="project-name">Project: Visual Display Project (VD S/W R&amp;D G)</p>
+                    <ul>
+                        <li>Built CI pipelines to build, test, and release Visual Display images, with Artifactory as the release gate.</li>
+                        <li>Shortened build times by running model image builds as parallel jobs.</li>
+                        <li>Analyzed build and defect errors and proposed fixes to improve development efficiency.</li>
+                    </ul>
+                </div>
+
+                <!-- TMA Solutions -->
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">TMA SOLUTIONS</span>
+                        <span class="date">04/2022 &ndash; 03/2024</span>
+                    </div>
+                    <div class="entry-subheader">
+                        <span class="title">DevOps Engineer</span>
+                        <span class="location">Ho Chi Minh City</span>
+                    </div>
+
+                    <p class="project-name">Project: 5G</p>
+                    <ul>
+                        <li>Maintained Jenkins CI/CD pipelines for embedded systems and microservice micro-version releases.</li>
+                        <li>Built reusable Jenkins Shared Library modules for the DevOps team.</li>
+                        <li>Automated daily service version reports and release notes with the ELK Stack.</li>
+                        <li>Integrated SAST and DAST checks into CI pipelines and resolved pipeline failures.</li>
+                    </ul>
+
+                    <p class="project-name">Project: Enterprise Asset Management</p>
+                    <ul>
+                        <li>Automated build, deployment, and testing in GitLab CI/CD, including SAST and DAST.</li>
+                        <li>Containerized microservices and managed Ingress/Egress controllers.</li>
+                        <li>Developed Python modules to automate CI/CD tasks.</li>
+                    </ul>
+                </div>
+
+                <!-- ITSS Training (internship) -->
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">ITSS TRAINING</span>
+                        <span class="date">01/2020 &ndash; 06/2020</span>
+                    </div>
+                    <div class="entry-subheader">
+                        <span class="title">Software Engineer Intern</span>
+                        <span class="location"></span>
+                    </div>
+                    <ul>
+                        <li>Developed web applications with Angular and TypeScript, using Git and GitHub for collaboration.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Education -->
+            <section class="cv-section">
+                <h2>EDUCATION</h2>
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">HOA SEN UNIVERSITY</span>
+                        <span class="date">09/2017 &ndash; 03/2022</span>
+                    </div>
+                    <div class="entry-subheader">
+                        <span class="title">Bachelor &ndash; Communication and Computer Networking</span>
+                        <span class="location">Ho Chi Minh City</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Certifications -->
+            <section class="cv-section">
+                <h2>CERTIFICATIONS</h2>
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">AWS CERTIFIED SOLUTIONS ARCHITECT &ndash; ASSOCIATE</span>
+                        <span class="date">03/2025 &ndash; 03/2028</span>
+                    </div>
+                </div>
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">AWS CERTIFIED DEVELOPER &ndash; ASSOCIATE</span>
+                        <span class="date">04/2026 &ndash; 04/2029</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Awards -->
+            <section class="cv-section">
+                <h2>AWARDS</h2>
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">VPBANK TECHNOLOGY HACKATHON 2025 SENIOR TRACK (TOP WARRIOR)</span>
+                        <span class="date">11/2025</span>
+                    </div>
+                    <div class="entry-subheader">
+                        <span class="title">VPBank &amp; AWS Vietnam</span>
+                        <span class="location"></span>
+                    </div>
+                </div>
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <span class="company">SAMSUNG INNOVATION TECH CHALLENGE 2022 (2ND PLACE)</span>
+                        <span class="date">01/2022</span>
+                    </div>
+                    <div class="entry-subheader">
+                        <span class="title">Samsung Innovation Campus</span>
+                        <span class="location"></span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="../assets/js/print-cv.js"></script>
+</body>
+</html>
