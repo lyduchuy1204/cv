@@ -6,6 +6,8 @@
 
 ☸️ **Kubernetes-focused variant:** [lyduchuy1204.github.io/cv/on-premise](https://lyduchuy1204.github.io/cv/on-premise/)
 
+🆕 **Latest CV (YODY, EKS-focused):** [lyduchuy1204.github.io/cv/latest](https://lyduchuy1204.github.io/cv/latest/)
+
 [![Deploy CV to GitHub Pages](https://github.com/lyduchuy1204/cv/actions/workflows/deploy.yml/badge.svg)](https://github.com/lyduchuy1204/cv/actions/workflows/deploy.yml)
 
 This repository hosts my online CV, served as a static site through
@@ -48,6 +50,8 @@ cv/
 ├── index.html                 # CV entry point (HTML content)
 ├── on-premise/
 │   └── index.html             # Kubernetes / platform-focused CV variant
+├── latest/
+│   └── index.html             # Latest CV (current role at YODY)
 ├── README.md                  # This file
 ├── .gitignore                 # Ignored files
 ├── assets/
